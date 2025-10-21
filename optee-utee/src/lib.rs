@@ -16,7 +16,6 @@
 // under the License.
 
 #![cfg_attr(not(target_os = "optee"), no_std)]
-#![cfg_attr(not(target_os = "optee"), feature(error_in_core))]
 
 // Requires `alloc`.
 #[macro_use]
